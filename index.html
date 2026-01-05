@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mushroom Kingdom - Download</title>
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background-color: #f0f0f0; }
+        .container { text-align: center; padding: 20px; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 90%; max-width: 400px; }
+        h1 { font-size: 1.4rem; color: #333; margin-bottom: 10px; }
+        p { color: #666; font-size: 0.95rem; }
+        .btn-main { display: block; width: 100%; padding: 14px; margin: 12px 0; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; text-decoration: none; box-sizing: border-box; font-size: 1rem; }
+        .btn-app { background-color: #e91e63; color: white; }
+        
+        /* Popup Styles */
+        #overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); display: flex; justify-content: center; align-items: center; z-index: 1000; }
+        .popup { background: white; padding: 25px; border-radius: 20px; text-align: center; width: 85%; max-width: 320px; position: relative; }
+        .popup h2 { font-size: 1.3rem; margin-top: 0; color: #222; }
+        .section-label { font-size: 0.8rem; font-weight: bold; color: #999; text-transform: uppercase; margin-top: 15px; display: block; }
+        
+        .btn-music { background-color: #00d46a; color: white; }
+        .btn-book { background-color: #ff9900; color: white; } /* Amazon Orange */
+        
+        .close-link { background: none; border: none; color: #aaa; cursor: pointer; font-size: 0.9rem; margin-top: 10px; text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Mushroom Kingdom</h1>
+    <p>Your download is ready.</p>
+    <a href="https://install.page/mushroomkingdom" class="btn-main btn-app">Install App Now</a>
+</div>
+
+<div id="overlay">
+    <div class="popup">
+        <h2>Exclusive Offers</h2>
+        <p>Before you download, check out these latest releases!</p>
+
+        <span class="section-label">New Music</span>
+        <a href="https://linkco.re/U2VH9B6q?lang=en" target="_blank" class="btn-main btn-music">Listen to My New Song</a>
+
+        <span class="section-label">New eBook</span>
+        <a href="https://www.amazon.co.jp/dp/B0FN77B312?ref_=quick_view_ref_tag" target="_blank" class="btn-main btn-book">"A City Under Neon Lights"</a>
+
+        <button onclick="closePopup()" class="close-link">Skip and continue to download</button>
+    </div>
+</div>
+
+<script>
+    function closePopup() {
+        document.getElementById('overlay').style.display = 'none';
+    }
+</script>
+
+</body>
+</html>
